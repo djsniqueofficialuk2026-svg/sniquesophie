@@ -1,0 +1,6 @@
+{
+  "name": "SniqueSophie",
+  "description": "Love SMS, Poems & Romantic Stories in English and Luganda",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

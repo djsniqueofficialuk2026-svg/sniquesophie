@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Outer romantic rose gold glowing circle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF0B0B0"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M 50,10 A 40,40 0 1,1 49.9,10 Z" />
+
+    <!-- A second concentric inner ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#50FF2A66"
+        android:strokeWidth="1.5"
+        android:pathData="M 50,16 A 34,34 0 1,1 49.9,16 Z" />
+
+    <!-- A beautiful centered heart icon -->
+    <!-- Heart Path: Starting from top center (50, 38) curved out to left and right and down to bottom tip (50, 72) -->
+    <path
+        android:fillColor="#FFFF2A66"
+        android:pathData="M 50,75 L 47,72 C 34,60 25,52 25,41 C 25,32 32,25 41,25 C 46,25 50,29 52,31 C 54,29 58,25 63,25 C 72,25 79,32 79,41 C 79,52 70,60 57,72 Z" />
+
+    <!-- Small decorative sparkle/star in the top-right corner -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M 68,22 L 70,24 L 72,22 L 70,20 Z" />
+</vector>
